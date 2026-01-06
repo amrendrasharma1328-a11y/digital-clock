@@ -1,0 +1,51 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #1d2671, #c33764);
+}
+
+.clock {
+  width: 100%;
+  max-width: 380px;
+  height: 24vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+
+  border-radius: 15px;
+  padding: 20px;
+
+  box-shadow:
+    0px 0px 10px rgba(0, 0, 0, 0.1),
+    0px 10px 20px rgba(0, 0, 0, 0.7);
+}
+
+.clock h1 {
+  font-size: 3.5rem;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 2px;
+}
+
+.clock span {
+  position: relative;
+  top: -13%;
+  margin-left: 15px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+}
